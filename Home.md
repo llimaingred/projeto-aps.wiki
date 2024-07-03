@@ -10,4 +10,5 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 |Ator|Descrição|
 |-----|---------|
 |Usuário|É o perfil comum de acesso ao sistema: alunos e terceirizados.|
-|Vigilante|Perfil responsável por gerenciar posso das chaves.|# ##  
+|Vigilante|Perfil responsável por gerenciar posso das chaves.|# ## 
+|aluno|perfil que recebe a autorização para pegar a chave.| 
