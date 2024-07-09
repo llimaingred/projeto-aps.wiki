@@ -5,6 +5,7 @@ Este documento tem como objetivo definir e organizar as características sobre o
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves em uma instituição de ensino.
 ##  # 2. Visão dos Casos de Uso
 
+![Diagrama sem nome drawio](https://github.com/llimaingred/projeto-aps/assets/164083160/4335705c-80b2-4bb7-97eb-def1e805caf9)
 
 ## 2.1 Atores do casos de Uso
 |Ator|Descrição|
