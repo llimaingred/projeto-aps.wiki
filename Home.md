@@ -9,6 +9,6 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 2.1 Atores do casos de Uso
 |Ator|Descrição|
 |-----|---------|
-|Usuário|É o perfil comum de acesso ao sistema: alunos e terceirizados.|
+|Servidor|É o perfil comum de acesso ao sistema: alunos e terceirizados.|
 |Vigilante|Perfil responsável por gerenciar posso das chaves.|# ## 
-|aluno|perfil que recebe a autorização para pegar a chave.| 
+|Usuario|perfil que recebe a autorização para pegar a chave.| 
