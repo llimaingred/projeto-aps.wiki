@@ -13,3 +13,6 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 |Servidor|É o perfil comum de acesso ao sistema: alunos e terceirizados.|
 |Vigilante|Perfil responsável por gerenciar posso das chaves.|# ## 
 |Usuario|perfil que recebe a autorização para pegar a chave.| 
+
+# 3.2 Colaboração entre Classes 
+* Oobjeto deste tópico é 
