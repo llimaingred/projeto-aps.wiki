@@ -36,3 +36,8 @@ para um usuário.
 -Criar objeto chave
 -Verificar se a chave está disponível
 -Verificar se o usuário tem autorização.
+-Add data de entrega da chave.
+-Mudar a chave para indisponível.
+
+**Resposabilidade**: devolver()- Retirar a posse da chave de um usuário.
+-
