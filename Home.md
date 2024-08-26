@@ -14,8 +14,16 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 |Vigilante|Perfil responsável por gerenciar posso das chaves.|# ## 
 |Usuario|perfil que recebe a autorização para pegar a chave.| 
 
-# 3.2 Colaboração entre Classes 
+# 3.2 Colaboração entre Classes
+
 
 ![2024t drawio](https://github.com/user-attachments/assets/205096e0-a4bc-49be-8553-325659bf78f1)
 
-* Oobjeto deste tópico é 
+* ### 3.2.2 Lógica das Responsabilidades
+**Classe**: Posse
+** Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave
+para um usuário.
+-Verificar se o usuário(matrícula) existe.
+-Criar objeto  usuário 
+-Verificar se a chave (código) existe.
+-Criar objeto chave
